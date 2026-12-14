@@ -1,0 +1,41 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+llm_venv/
+venv/
+.env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Hugging Face model cache
+.cache/
+huggingface/
+D:\LLM_Models/
+
+# PyTorch and model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
